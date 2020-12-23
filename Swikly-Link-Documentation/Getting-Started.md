@@ -6,7 +6,7 @@ A Swikly Transaction Link is a specific URL created to redirect an end-user to a
 - a `ctrlKey` [parameter](https://github.com/swikly/swikly-link/wiki/Standard-Parameters) to **[authenticate](https://github.com/swikly/swikly-link/wiki/Link-Authentication)** the link
 - **[Standard Parameters](https://github.com/swikly/swikly-link/wiki/Standard-Parameters)**
 
-##Link Transaction Flow
+## Link Transaction Flow
 
 1. A transaction link must be provided to the end-user (by email, in a website button, etc. depending on your application). 
 
