@@ -17,7 +17,7 @@ Please note that the *Overview Page* step can be skipped in certain conditions d
 
 4. If you have set the `callBackURL` [Standard Parameter](https://github.com/swikly/swikly-link/wiki/Standard-Parameters), your system will receive a POST notification of the successfull transaction as described in **[Callback URL and Redirect URL parameters](https://github.com/swikly/swikly-link/wiki/Callback-URL-and-Redirect-URL-parameters)**.
 
-##Definitions
+## Definitions
 
 |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Definition  |
 |---|---|
