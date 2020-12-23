@@ -13,7 +13,7 @@ Each transaction link you create, or generate within your application, has to be
 | linkId  | linkId provided by Swikly or leave it empty if you don't use it |
 | freeText  | Set value or leave it empty if you don't use it |
 | Link Secret | Swikly's account *Link Secret* found at **My Account** > **Developers** |
-&nbsp;
+
 You must have an active Swikly account, a **Link Secret** and a Swikly **userId** to create a custom Swikly Transaction Link. Create your account in the **[sandbox environment](https://github.com/swikly/swikly-link/wiki/Environments)** for testing or in the **[production environment](https://github.com/swikly/swikly-link/wiki/Environments)** to go live. Once connected to your Swikly account, go to:  **My Account** > **Developers**. You will find your **Link Secret** and account **userId** in this section.
 
 ### Sample usage with the following dummy user:
