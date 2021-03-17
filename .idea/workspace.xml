@@ -1,7 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="645e05b2-70a9-4fec-8abf-96be9410b99e" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/3.-Link-Authentication.md" beforeDir="false" afterPath="$PROJECT_DIR$/3.-Link-Authentication.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/4.-Standard-Parameters.md" beforeDir="false" afterPath="$PROJECT_DIR$/4.-Standard-Parameters.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="1m44s1aZahGr4h8MhRRpd0lv9Ir" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
   <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
     <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
     <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="vue.rearranger.settings.migration" value="true" />
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="645e05b2-70a9-4fec-8abf-96be9410b99e" name="Default Changelist" comment="" />
+      <created>1608739732400</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1608739732400</updated>
+      <workItem from="1608739733508" duration="1291000" />
+      <workItem from="1615976825681" duration="547000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="746" y="312" width="424" height="496" key="FileChooserDialogImpl" timestamp="1608740991661">
+      <screen x="0" y="27" width="1920" height="1053" />
+    </state>
+    <state x="746" y="312" width="424" height="496" key="FileChooserDialogImpl/0.27.1920.1053@0.27.1920.1053" timestamp="1608740991661" />
+    <state x="648" y="290" width="623" height="632" key="find.popup" timestamp="1608740581778">
+      <screen x="0" y="27" width="1920" height="1053" />
+    </state>
+    <state x="648" y="290" width="623" height="632" key="find.popup/0.27.1920.1053@0.27.1920.1053" timestamp="1608740581778" />
   </component>
 </project>
