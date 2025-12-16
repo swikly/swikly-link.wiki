@@ -1,12 +1,7 @@
-Welcome to [Swikly](https://www.swikly.com)'s Transaction Link documentation.  
-Swikly enables you to generate a transaction link for any transaction request type:
+Welcome to [Swikly](https://www.swikly.com)'s documentation.  
 
- - Deposit, down payment or payment.
- - Complex transaction requests of any combination.
 
-<u>**[Getting Started](https://github.com/swikly/swikly-link/wiki/1.-Getting-Started)**</u>
+Swikly allows you to create a request (deposit, no-show or payment) in different ways : 
+ - Using our API. [Details in our dedicated documentation](https://api.v2.swikly.com/)
+ - Using transaction permalinks (deprecated). [Details in this wiki](https://github.com/swikly/swikly-link/wiki/1.-Getting-Started)
 
-## About Swikly
-*Swikly is a French start-up that specializes in online security deposits, down payments and payments. Swikly is a trusted third party for all players in the fields of vacation and mobility rental. With Swikly, business professionals can protect their rented properties - apartments or vehicles - without the constraints of cheques and bank wires. Securing a deposit can be made instantly and in a few clicks, without debiting the customer or impacting his credit card or bank limit.*
-
-<sub>[Previous Documentation (depreciated)](http://storage.swikly.com/docs/EN-LeLienSwikly-URLParameter.pdf)</sub>
