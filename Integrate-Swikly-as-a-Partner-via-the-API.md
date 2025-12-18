@@ -9,11 +9,11 @@ Swikly makes it easy to integrate Swikly as a Partner App. The integration proce
 * We provide you with 2 dedicated Partner API keys for both sandbox and production environments. These keys allows you to use the API for all connected Swikly accounts.
 * You [create a sandbox account](https://app.sandbox.swikly.com/register/) in the sandbox environment. We can assist you with the configuration if needed.
 * You develop the integration using our [public API](https://api.v2.swikly.com/v1#post-/accounts/-accountId-/requests). You can contact us at any time if required.
-* We create a public “integration guide” explaining how our services work together.
+* We create a public "integration guide" explaining how our services work together.
 
 ## How does a customer connect their Swikly account to your app?
 
-* The customer searches for your app in the `Apps & integration` menu and selects it. Your app page is displayed with the status “Account not connected”.
+* The customer searches for your app in the `Apps & integration` menu and selects it. Your app page is displayed with the status "Account not connected".
 * Click **“Allow connection”**.
 
 <details> 
@@ -42,7 +42,7 @@ To retrieve the `account_id`, you can:
 <details> 
 <summary>Connect an account to partner</summary>
 
-![alt](https://github.com/user-attachments/assets/80d06c4d-7ccd-4b75-a287-df36110c185e)
+![alt](https://github.com/user-attachments/assets/009b922a-9ca6-47d7-9ee3-f16d603f46a9)
 
 </details>
 
