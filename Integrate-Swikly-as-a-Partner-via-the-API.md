@@ -6,7 +6,7 @@ Swikly makes it easy to integrate Swikly as a Partner App. The integration proce
 
 * Contact us to define the partnership terms and determine the best user experience for our mutual customers.
 * We add your app to the Swikly app list. Mutual customers can access it from the `Apps & integration` menu.
-* We provide you with 2 dedicated Partner API keys for both sandbox and production environments. These keys allows you to use the API for all connected Swikly accounts.
+* We provide you with 2 dedicated Partner API keys for both sandbox and production environments. These keys allow you to use the API for all connected Swikly accounts. You MUST NOT use the Swikly account Api Key or ask our mutual client for their API Key.
 * You [create a sandbox account](https://app.sandbox.swikly.com/register/) in the sandbox environment. We can assist you with the configuration if needed.
 * You develop the integration using our [public API](https://api.v2.swikly.com/v1#post-/accounts/-accountId-/requests). You can contact us at any time if required.
 * We create a public "integration guide" explaining how our services work together.
